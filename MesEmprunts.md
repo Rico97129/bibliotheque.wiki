@@ -15,4 +15,19 @@ Pour savoir où j'en suis, et prolonger mes emprunts sans me déplacer.
 ### Diagramme de séquence
 
 <pre>
+@startuml
+participant Navigateur
+participant Vue
+
+Navigateur -> Controleur: GET /mesEmprunts
+Controleur -> Controleur: trouver le user en session
+Controleur -> Controleur: user est null ?
+Controleur -> Dao: 
+Dao -> SGBD: SELECT ...
+SGBD --> Dao: lignes ou erreur
+Dao --> Controleur: array de lignes $ouvrages\nou exception
+Controleur -> Controleur: exception ?
+Controleur -> Vue: ouvragesV.php
+Vue --> Navigateur: tableau html\ndes ouvrages
+@enduml
 </pre>
