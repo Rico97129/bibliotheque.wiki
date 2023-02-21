@@ -5,6 +5,7 @@
 ![ouvragesParAuteurSequence](https://user-images.githubusercontent.com/108510083/220338871-34d223bf-18f0-4d39-8816-b8ad54e21806.png)
 
 Code plantuml du diagramme :
+<pre>
 @startuml
 participant Navigateur
 participant Vue
@@ -18,3 +19,4 @@ Dao --> Controleur: array(Ouvrage)\nstocké dans $ouvrages
 Controleur -> Vue: ouvragesV.php
 
 @enduml
+</pre>
