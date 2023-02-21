@@ -20,3 +20,9 @@ Controleur -> Vue: ouvragesV.php
 
 @enduml
 </pre>
+
+## Démarche
+1. Le contrôleur crée en dur des ouvrages dans $ouvrages, et la vue les affiche correctement
+1. Le contrôleur met en dur un idAuteur et la dao trouve les ouvrages pour cet idAuteur
+1. Le contrôleur contrôle le idAuteur, qui n'est plus en dur
+1. Le contrôleur contrôle les exceptions possibles de la Dao
