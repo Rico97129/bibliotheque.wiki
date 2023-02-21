@@ -14,6 +14,9 @@ Pour savoir où j'en suis, et prolonger mes emprunts sans me déplacer.
 ## Conception
 ### Diagramme de séquence
 
+
+![mesEmpruntsSequence](https://user-images.githubusercontent.com/65162040/220353735-b4412446-b5a1-4a97-8e99-1ec8a4dace39.png)
+
 <pre>
 @startuml
 participant Navigateur
@@ -22,12 +25,12 @@ participant Vue
 Navigateur -> Controleur: GET /mesEmprunts
 Controleur -> Controleur: trouver le user en session
 Controleur -> Controleur: user est null ?
-Controleur -> Dao: 
+Controleur -> Dao: EmpruntDao\n.getByIdAbonne(user.getId())
 Dao -> SGBD: SELECT ...
 SGBD --> Dao: lignes ou erreur
-Dao --> Controleur: array de lignes $ouvrages\nou exception
+Dao --> Controleur: array de lignes $emprunts\nou exception
 Controleur -> Controleur: exception ?
-Controleur -> Vue: ouvragesV.php
-Vue --> Navigateur: tableau html\ndes ouvrages
+Controleur -> Vue: mesEmpruntsV.php
+Vue --> Navigateur: tableau html\ndes emprunts
 @enduml
 </pre>
