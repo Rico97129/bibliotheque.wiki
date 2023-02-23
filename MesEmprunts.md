@@ -36,6 +36,7 @@ Vue --> Navigateur: tableau html\ndes emprunts
 </pre>
 
 ## Etapes de réalisation
-1. Le contrôleur met en dur $idUser et $emprunts, et la vue les affiche correctemeny
+1. Le contrôleur met en dur $idUser et $emprunts, et la vue les affiche correctement
+1. Traiter l'affichage ou non du bouton prolonger
 1. La dao fournit la liste
 1. Le contrôleur récupère le idUser de la session Web.
