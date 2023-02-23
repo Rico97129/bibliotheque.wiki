@@ -40,3 +40,4 @@ Vue --> Navigateur: tableau html\ndes emprunts
 1. La dao fournit la liste
 1. Le contrôleur récupère le idUser de la session Web.
 1. Traiter l'affichage ou non du bouton prolonger
+1. Traiter les exceptions sql
