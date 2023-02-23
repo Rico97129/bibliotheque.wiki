@@ -15,14 +15,25 @@ L'adresse de la page contient le id de l'ouvrage
 
 ## Conception
 ### Diagramme de séquence
+![exemplairesSequence](https://user-images.githubusercontent.com/50031163/220888817-5c4446a0-572d-42cd-a154-99aa2f9fa0db.png)
 
+<pre>@startuml
+participant Navigateur
+participant Vue
+
+Navigateur -> Controleur: GET exemplaires?idOuvrage=id
+Controleur -> Controleur: id présent et entier ?
+Controleur -> Dao: ExemplaireDao::getByIdOuvrage(id)
+Dao -> SGBD: SELECT ...
+SGBD --> Dao: lignes ou erreur
+Dao --> Controleur: array(Exemplaire)\nstocké dans $exemplaires
+Controleur -> Vue: exemplairesV.php
+
+@enduml
+</pre>
 
 ## étape se réalisation
 1. id d'ouvrage en dure sur le controller
 1. le controller met l'id en dure $idOuvrage et $idEmrunt puis afficher la vue
 1. faire appelle la couche dao pour recupere les exemplaire
 1. le controller recupere le id
-
-
-<pre>
-</pre>
