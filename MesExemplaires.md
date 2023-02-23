@@ -19,7 +19,7 @@ L'adresse de la page contient le id de l'ouvrage
 
 ## étape se réalisation
 1. id d'ouvrage en dure sur le controller
-1. un qui est dispo et un qui est emprunter 
+1. le controller met l'id en dure $idOuvrage et $idEmrunt puis afficher la vue
 1. faire appelle la couche dao pour recupere les exemplaire
 1. le controller recupere le id
 
