@@ -7,6 +7,6 @@ Pour en ajouter un.
 ### Critères d'acceptation
 1. Je dois être connecté (en tant que bibliothecaire)
 1. Je dois pouvoir taper le titre et avoir une liste deroulante des auteurs dans laquelle choisir
-1. Si l'ouvrage rentré n'existe pas dans la base de donnée , l'ouvrage est créé puis je suis redirigié vers la page des ouvrages
-1. Si l'ouvrage existe deja , je suis renvoyé vers une page d'erreur ou il est indiqué que l'ouvrage existe deja dans la base de donnée
+1. Si le titre et l'auteur n'existe pas dans la base de données, je suis redirigié vers la page des ouvrages
+1. Si l'ouvrage existe deja, j'en suis averti
 
