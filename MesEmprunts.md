@@ -17,6 +17,8 @@ Pour savoir où j'en suis, et prolonger mes emprunts sans me déplacer.
 
 ![mesEmpruntsSequence](https://user-images.githubusercontent.com/65162040/220353735-b4412446-b5a1-4a97-8e99-1ec8a4dace39.png)
 
+
+
 <pre>
 @startuml
 participant Navigateur
@@ -41,3 +43,12 @@ Vue --> Navigateur: tableau html\ndes emprunts
 1. Le contrôleur récupère le idUser de la session Web.
 1. Traiter l'affichage ou non du bouton prolonger
 1. Traiter les exceptions sql
+
+## cas 
+1. abonné sans emprunt => vérifier que message "pas d'emprunts"
+1. abonné a des emprunts
+   1. 1 emprunt sans renouvellement => le bouton prolonger est visible et activé
+   1. 1 emprunt avec 1renouvellement => idem
+   1. 1 emprunt avec 2 renouvellement => pas de bouton prolonger
+
+Il nous faut 2 abonnés (ci-dessus) + 3 exemplaires dans des bibliothèques différentes (pour voir que le nom est bien différent) avec le statut ad hoc
