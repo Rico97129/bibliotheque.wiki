@@ -37,3 +37,10 @@ Controleur -> Vue: exemplairesV.php
 1. le controller met l'id en dure $idOuvrage et $idEmrunt puis afficher la vue
 1. faire appelle la couche dao pour recupere les exemplaire
 1. le controller recupere le id
+
+
+# Cas de test
+
+1. la liste d'ouvrage avec 2 ouvrages differents
+1. pour un ouvrage il faut avoir un exemplaire emprunter et un non emprunter avec les bibliotheques differentes
+
